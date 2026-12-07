@@ -1,0 +1,5 @@
+--appid=4659070
+--depots
+addappid(4659070,1,"2c6beac8cb72054a9285bcd41aa300ebbdf0533e005939b17b80a3f2278dfe31")
+--noupdate
+setManifestid(4659070,"5694206179689296403")
