@@ -2,47 +2,11 @@
   "appid": 553850,
   "depots": {
     "553851": {
-      "manifestid": "1633142676063880882",
+      "manifestid": "1003688391287574396",
       "has_key": true
     },
     "553853": {
-      "manifestid": "3806658123737657750",
-      "has_key": true
-    },
-    "553854": {
-      "manifestid": "765663943508892368",
-      "has_key": true
-    },
-    "2506210": {
-      "manifestid": "6661971760813946306",
-      "has_key": true
-    },
-    "2506220": {
-      "manifestid": "36785978363684445",
-      "has_key": true
-    },
-    "2506240": {
-      "manifestid": "1313846963899439453",
-      "has_key": true
-    },
-    "2506250": {
-      "manifestid": "2369260179486111967",
-      "has_key": true
-    },
-    "2506260": {
-      "manifestid": "3600991563163742170",
-      "has_key": true
-    },
-    "2506270": {
-      "manifestid": "8195728103105771235",
-      "has_key": true
-    },
-    "2506280": {
-      "manifestid": "7752777269251001659",
-      "has_key": true
-    },
-    "4199890": {
-      "manifestid": "585558679543434071",
+      "manifestid": "548289674083102718",
       "has_key": true
     }
   }
